@@ -1,0 +1,65 @@
+problem:
+  n: 4096
+  m: 1024
+  sparsity: 160
+  sigma: 0.01
+  lambda_ratio: 0.1
+  amplitude: 1.0
+  x0: zero
+gpsr:
+  max_iter: 30000
+  nonmonotone_window: 10
+  bb_alpha_min: 1.0e-12
+  bb_alpha_max: 1.0e12
+  c1: 0.0001
+  ls_backtrack: 0.5
+  ls_max: 80
+  eta_proj_gd: 1.0e-30
+certificate:
+  gap_tiers:
+  - 0.0001
+  - 1.0e-05
+  - 1.0e-06
+  kkt_report: true
+  tiny: 1.0e-30
+  identity_rel_tol: 1.0e-09
+  roundoff_factor: 100.0
+  dual_feas_rel_tol: 1.0e-12
+prp:
+  max_stages: 12
+  max_iter_per_stage: 30000
+  max_total_iter: 150000
+  mu0_mode: lambda
+  mu_min: 1.0e-12
+  fallback_ratio: 0.2
+  gamma_stage: 1.0
+  max_unsolved_stages: 3
+  descent_eta: 0.0001
+  angle_eta: 0.001
+  periodic_restart: 1000000000
+  stagnation_window: 20
+  stagnation_ftol: 1.0e-16
+  max_stage_retries: 1
+line_search:
+  c1: 0.0001
+  c2: 0.1
+  expansion: 2.0
+  alpha_min: 1.0e-16
+  alpha_max: 1.0e8
+  max_bracket_iter: 40
+  max_zoom_iter: 40
+  interval_tol: 1.0e-14
+  verify_rel_tol: 1.0e-09
+mu_controller:
+  enabled: true
+  min_valid_stages: 2
+  regression_window: 3
+  perturbation_ratio_max: 0.25
+  p_min_numeric: 0.25
+  p_max_numeric: 3.0
+  q_min: 0.05
+  q_max: 0.5
+  r2_min: 0.95
+budget:
+  wall_seconds: 1500.0
+  max_pairs: 500000
