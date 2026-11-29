@@ -29,3 +29,7 @@ python Code/q3.py --seed 1000 --method gpsr --output outputs/q3-gpsr.csv
 ~~~
 
 `q1.py --edge-only` 使用纯保边目标。`q2.py --help` 可查看各势函数及参数。第三问以同一个种子运行 PRP 和 GPSR，可得到相同实例的两组重构结果。
+
+## 许可
+
+本仓库的原创内容采用 [GNU Affero General Public License v3.0](LICENSE)（`AGPL-3.0-only`）。题目材料、题给数据、评述及其他第三方材料的使用条件以各自来源为准。
